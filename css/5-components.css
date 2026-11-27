@@ -1,0 +1,170 @@
+/* ==========================================================
+   5) COMPONENTS
+   عناصر قابلة لإعادة الاستخدام: أزرار، شارات، كروت.
+   ========================================================== */
+
+/* ----- Utility: نص بتدرج لوني ----- */
+.grad {
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ----- Eyebrow: سطر صغير فوق عنوان القسم ----- */
+.eyebrow {
+  margin-bottom: var(--space-2);
+  font-family: var(--font-heading);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent-text);
+}
+
+/* ----- Buttons ----- */
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border: 2px solid transparent;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(120deg, var(--color-violet), var(--color-button-end));
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform var(--duration-fast), box-shadow var(--duration-fast),
+    border-color var(--duration-fast);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px -8px rgba(236, 72, 153, 0.55);
+}
+
+.btn--outline {
+  background: none;
+  border-color: var(--color-line);
+  color: var(--color-text);
+}
+
+.btn--outline:hover {
+  border-color: var(--color-pink);
+  box-shadow: none;
+}
+
+/* ----- Badge ----- */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: var(--space-3);
+  padding: 8px 16px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.badge__dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #22c55e;
+}
+
+/* ----- Chip: شريحة عائمة ----- */
+.chip {
+  position: absolute;
+  padding: 10px 16px;
+  border: 1px solid var(--color-line);
+  border-radius: 14px;
+  background: var(--color-surface);
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 700;
+  box-shadow: 0 12px 30px -12px rgba(0, 0, 0, 0.35);
+}
+
+/* ----- Card ----- */
+.card {
+  padding: 28px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  transition: transform var(--duration-fast), border-color var(--duration-fast),
+    box-shadow var(--duration-fast);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: var(--color-pink);
+  box-shadow: var(--shadow-card);
+}
+
+.card__icon {
+  display: block;
+  margin-bottom: var(--space-2);
+  font-size: 1.9rem;
+}
+
+.card__title {
+  margin-bottom: var(--space-1);
+}
+
+.card__text {
+  color: var(--color-muted);
+}
+
+/* ----- Button variants للأقسام الملونة (Contact) ----- */
+.btn--light {
+  background: #fff;
+  color: var(--color-violet);
+}
+
+.btn--ghost {
+  background: none;
+  border-color: rgba(255, 255, 255, 0.6);
+  color: #fff;
+}
+
+.btn--ghost:hover {
+  border-color: #fff;
+  box-shadow: none;
+}
+
+/* ----- Tags ----- */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-bottom: var(--space-3);
+}
+
+.tags li {
+  padding: 4px 12px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-pill);
+  background: var(--color-bg);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+/* ----- Note (ملاحظة القرار التقني) ----- */
+.note {
+  margin-bottom: var(--space-3);
+  padding: 10px var(--space-2);
+  border-left: 4px solid var(--color-amber);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  background: var(--color-bg);
+  font-size: 0.95rem;
+}
+
+/* ----- Subhead ----- */
+.subhead {
+  margin: var(--space-4) 0 var(--space-2);
+  font-size: 1.5rem;
+}
