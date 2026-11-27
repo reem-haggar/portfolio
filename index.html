@@ -3,160 +3,283 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Reem Haggar - Full Stack Developer (MEAN Stack) portfolio">
+  <title>Reem Haggar | Web Developer</title>
+  <meta name="description" content="Reem Haggar is a web developer who builds fast, responsive websites for small businesses. Available for freelance projects.">
   <meta name="author" content="Reem Haggar">
-  <title>Reem Haggar | Full Stack Developer</title>
+  <meta name="theme-color" content="#7c3aed">
+
+  <!-- Open Graph: شكل اللينك لما يتشارك على لينكدإن وواتساب -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Reem Haggar | Web Developer">
+  <meta property="og:description" content="Fast, responsive websites for small businesses.">
+
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Styles: الترتيب مهم، بنفس أرقام الملفات -->
+  <link rel="stylesheet" href="css/1-variables.css">
+  <link rel="stylesheet" href="css/2-reset.css">
+  <link rel="stylesheet" href="css/3-base.css">
+  <link rel="stylesheet" href="css/4-layout.css">
+  <link rel="stylesheet" href="css/5-components.css">
+  <link rel="stylesheet" href="css/6-sections.css">
+  <link rel="stylesheet" href="css/7-animations.css">
+  <link rel="stylesheet" href="css/8-responsive.css">
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header>
-    <nav aria-label="Main navigation">
-      <a href="#home">Reem Haggar</a>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="#top" aria-label="Reem Haggar, back to top">RH<span class="logo__dot">.</span></a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul class="main-nav__list">
+          <li><a class="main-nav__link" href="#services">Services</a></li>
+          <li><a class="main-nav__link" href="#work">Work</a></li>
+          <li><a class="main-nav__link" href="#about">About</a></li>
+        </ul>
+        <a class="btn" href="#contact">Hire me</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-<section id="home">
-  <img
-    src="images/profile.jpeg"
-    alt="Portrait of Reem Haggar"
-    width="200"
-    height="300"
-  >
-  <h1>Hi, I'm Reem Haggar</h1>
-  <p>Full Stack Developer building web applications with the MEAN stack.</p>
-  <a href="#projects">View My Work</a>
-</section>
-    <section id="about">
-  <h2>About Me</h2>
-  <p>
-    I'm a third-year Computer Science student at the Faculty of Computers
-    and Information, currently training as a Full Stack Developer through
-    the NTI MEAN Stack program.
-  </p>
-  <p>
-    I build web applications using MongoDB, Express, Angular, and Node.js,
-    with a strong foundation in programming, problem-solving, and
-    object-oriented design. I enjoy turning ideas into clean,
-    maintainable code.
-  </p>
-  <p>
-    I'm looking for freelance projects and a junior Full Stack Developer
-    role where I can grow and deliver real value.
-  </p>
-</section>
+  <main id="main">
 
-    <section id="skills">
-  <h2>Skills</h2>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__blob hero__blob--1" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--2" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--3" aria-hidden="true"></div>
 
-  <article>
-    <h3>Frontend</h3>
-    <ul>
-      <li>HTML5</li>
-      <li>CSS3</li>
-      <li>JavaScript</li>
-    </ul>
-  </article>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="badge"><span class="badge__dot" aria-hidden="true"></span>Available for freelance · Egypt</p>
+          <h1 id="hero-title">I turn ideas into <span class="grad">fast, beautiful</span> websites.</h1>
+          <p class="hero__lead">Hi, I’m Reem, a web developer. I build responsive websites that are clear, quick and easy for your customers to use.</p>
+          <div class="hero__actions">
+            <a class="btn" href="#work">See my work</a>
+            <a class="btn btn--outline" href="#contact">Let’s talk</a>
+          </div>
+        </div>
 
-  <article>
-    <h3>Backend</h3>
-    <ul>
-      <li>Node.js (learning)</li>
-      <li>Express (learning)</li>
-    </ul>
-  </article>
+        <div class="hero__visual">
+          <div class="hero__ring" aria-hidden="true"></div>
+          <img class="hero__photo" src="images/reem-hero.jpg" alt="Portrait of Reem Haggar" width="640" height="640">
+          <div class="chip chip--1" aria-hidden="true">📱 Responsive</div>
+          <div class="chip chip--2" aria-hidden="true">⚡ Fast</div>
+          <div class="chip chip--3" aria-hidden="true">&lt;/&gt; Clean code</div>
+        </div>
+      </div>
+    </section>
 
-  <article>
-    <h3>Database</h3>
-    <ul>
-      <li>SQL</li>
-      <li>MongoDB (learning)</li>
-    </ul>
-  </article>
-
-  <article>
-    <h3>Tools</h3>
-    <ul>
-      <li>Git &amp; GitHub</li>
-      <li>VS Code</li>
-    </ul>
-  </article>
-</section>
-
-   <section id="projects">
-  <h2>Projects</h2>
-
-  <article>
-    <h3>Portfolio Website</h3>
-    <p>
-      My personal portfolio, built from scratch with HTML, CSS,
-      and JavaScript. It grows as I learn.
-    </p>
-    <ul>
-      <li>HTML</li>
-      <li>CSS</li>
-    </ul>
-    <a href="[لينك GitHub للمشروع ده]" target="_blank" rel="noopener noreferrer">
-      View on GitHub
-    </a>
-  </article>
-
-  <article>
-    <h3>More projects coming soon</h3>
-    <p>Full stack projects built during my MEAN stack training will appear here.</p>
-  </article>
-</section>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <ul>
-        <li><a href="mailto:reemsaadhaggar11219@gmail.com">Email</a></li>
-        <li><a href="https://www.linkedin.com/in/reem-haggar-a37184321/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-        <li><a href="https://github.com/reem-haggar" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+    <!-- ================= MARQUEE (زخرفي) ================= -->
+    <div class="marquee" aria-hidden="true">
+      <ul class="marquee__track">
+        <li>HTML5</li><li>CSS3</li><li>Flexbox</li><li>Grid</li><li>Responsive Design</li><li>Animations</li><li>Git &amp; GitHub</li>
+        <li>HTML5</li><li>CSS3</li><li>Flexbox</li><li>Grid</li><li>Responsive Design</li><li>Animations</li><li>Git &amp; GitHub</li>
       </ul>
-     <form action="https://formspree.io/f/xqpqbwoo" method="POST">
-  <p>
-    <label for="name">Name</label><br>
-    <input type="text" id="name" name="name" required minlength="2" maxlength="60" autocomplete="name">
-  </p>
+    </div>
 
-  <p>
-    <label for="email">Email</label><br>
-    <input type="email" id="email" name="_replyto" required autocomplete="email">
-  </p>
+    <!-- ================= SERVICES ================= -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <p class="eyebrow">What I do</p>
+        <h2 id="services-title">Websites your customers will love</h2>
 
-  <p>
-    <label for="subject">Subject</label><br>
-    <select id="subject" name="subject" required>
-      <option value="" disabled selected>Choose a topic</option>
-      <option value="freelance">Freelance project</option>
-      <option value="job">Job opportunity</option>
-      <option value="other">Other</option>
-    </select>
-  </p>
+        <ul class="grid grid--4">
+          <li class="card">
+            <span class="card__icon" aria-hidden="true">🖥️</span>
+            <h3 class="card__title">Landing pages</h3>
+            <p class="card__text">One clear page that turns visitors into customers.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon" aria-hidden="true">🏢</span>
+            <h3 class="card__title">Business websites</h3>
+            <p class="card__text">Multi-page sites that look professional on every screen.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon" aria-hidden="true">📱</span>
+            <h3 class="card__title">Responsive redesign</h3>
+            <p class="card__text">Make your current site work beautifully on phones.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon" aria-hidden="true">🧩</span>
+            <h3 class="card__title">Full stack apps</h3>
+            <p class="card__text">Login, dashboards and a database. Coming soon.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-  <p>
-    <label for="message">Message</label><br>
-    <textarea id="message" name="message" rows="5" required minlength="10" maxlength="1000"
-              placeholder="Tell me about your project..."></textarea>
-  </p>
+    <!-- ================= WORK ================= -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <p class="eyebrow">Selected work</p>
+        <h2 id="work-title">Projects I’m proud of</h2>
 
-  <button type="submit">Send Message</button>
-</form>
+        <article class="project">
+          <div class="project__info">
+            <h3 class="project__title">Barber Shop Website</h3>
+            <!-- TODO: اكتبي وصف المشروع بكلامك: إيه هو؟ لمين؟ إيه اللي بنيتيه؟ -->
+            <p class="project__text">A responsive website for a barber shop: services, prices and booking details, designed to work on every screen.</p>
+            <ul class="tags" aria-label="Technologies used">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Responsive</li>
+            </ul>
+            <p class="note"><strong>Decision:</strong> one technical choice I made in this project, and why.</p>
+            <div class="project__links">
+              <!-- TODO: حطي لينك الموقع (GitHub Pages) ولينك الريبو -->
+              <a class="btn" href="#" target="_blank" rel="noopener noreferrer">Live demo</a>
+              <a class="btn btn--outline" href="#" target="_blank" rel="noopener noreferrer">Source code</a>
+            </div>
+          </div>
+
+          <!-- TODO: استبدلي ده بصورة للمشروع: <img src="images/barber-shop.jpg" alt="..." width="..." height="..."> -->
+          <div class="browser" aria-hidden="true">
+            <div class="browser__bar"><span></span><span></span><span></span></div>
+            <div class="browser__screen">Project screenshot</div>
+          </div>
+        </article>
+
+        <p class="soon">Next: my first full stack project from the MEAN stack program.</p>
+      </div>
+    </section>
+
+    <!-- ================= PROCESS ================= -->
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <p class="eyebrow">How I work</p>
+        <h2 id="process-title">Simple process, no surprises</h2>
+
+        <ol class="grid grid--4 steps">
+          <li class="step">
+            <h3 class="step__title">Understand</h3>
+            <p>We talk about your goal and your customers.</p>
+          </li>
+          <li class="step">
+            <h3 class="step__title">Design</h3>
+            <p>You see the layout before I write the code.</p>
+          </li>
+          <li class="step">
+            <h3 class="step__title">Build</h3>
+            <p>Clean code, tested on phone and desktop.</p>
+          </li>
+          <li class="step">
+            <h3 class="step__title">Deliver</h3>
+            <p>Launch, handover and support.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about">
+        <figure class="about__photo">
+          <img src="images/reem-about.jpg" alt="Reem Haggar smiling, wearing a dark outfit" width="720" height="960" loading="lazy">
+        </figure>
+
+        <div class="about__content">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">Engineer first, <span class="grad">builder always</span></h2>
+          <p>I’m a third-year Computer Science student at the Faculty of Computers and Information, training as a web developer. I care about how a website looks, how fast it loads, and whether everyone can use it.</p>
+          <p>I’m learning the full MEAN stack so I can build complete websites: the design, the server and the database.</p>
+
+          <h3 class="subhead">Skills</h3>
+          <ul class="skills">
+            <li class="skills__item">HTML5</li>
+            <li class="skills__item">CSS3</li>
+            <li class="skills__item">Flexbox &amp; Grid</li>
+            <li class="skills__item">Responsive Design</li>
+            <li class="skills__item">Git &amp; GitHub</li>
+            <li class="skills__item skills__item--learning">JavaScript · learning</li>
+            <li class="skills__item skills__item--learning">Node.js · learning</li>
+            <li class="skills__item skills__item--learning">MongoDB · learning</li>
+            <li class="skills__item skills__item--learning">Angular · learning</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Timeline -->
+      <div class="container">
+        <h3 class="subhead">My journey</h3>
+        <ol class="timeline">
+          <li class="timeline__item">
+            <time class="timeline__date" datetime="2026">2026</time>
+            <h4 class="timeline__title">NTI MEAN Stack Program</h4>
+            <p>Full stack training: MongoDB, Express, Angular and Node.js.</p>
+          </li>
+          <li class="timeline__item">
+            <time class="timeline__date" datetime="2025-10">Oct 2025</time>
+            <h4 class="timeline__title">Techne Summit</h4>
+            <p>Attended Egypt’s tech and startup conference.</p>
+          </li>
+          <li class="timeline__item">
+            <time class="timeline__date" datetime="2025">2025</time>
+            <h4 class="timeline__title">Future of Digital Countries Summit</h4>
+            <p>Attended the FDC Summit.</p>
+          </li>
+          <li class="timeline__item">
+            <time class="timeline__date">Ongoing</time>
+            <h4 class="timeline__title">B.Sc. Computer Science</h4>
+            <p>Faculty of Computers and Information, third year.</p>
+          </li>
+        </ol>
+
+        <ul class="events">
+          <li>
+            <figure class="events__item">
+              <img src="images/event-techne-summit.jpg" alt="Reem Haggar at the Techne Summit" width="600" height="800" loading="lazy">
+              <figcaption>At Techne Summit</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="events__item">
+              <img src="images/event-fdc-summit.jpg" alt="Reem Haggar at the FDC Summit" width="600" height="800" loading="lazy">
+              <figcaption>At FDC Summit</figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact">
+          <h2 id="contact-title">Have a project in mind?</h2>
+          <p class="contact__text">Tell me what you need. I reply as soon as I can.</p>
+                   <div class="contact__actions">
+            <a class="btn btn--light" href="mailto:reemsaadhaggar11219@gmail.com">Email me</a>
+            <a class="btn btn--ghost" href="https://wa.me/201011159664" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a class="btn btn--ghost" href="https://www.linkedin.com/in/reem-haggar-a37184321/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn btn--ghost" href="https://github.com/reem-haggar" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+          <a class="contact__email" href="mailto:reemsaadhaggar11219@gmail.com">reemsaadhaggar11219@gmail.com</a>
+        </div>
+      </div>
     </section>
 
   </main>
 
-  <footer>
-    <p>&copy; 2026 Reem Haggar. All rights reserved.</p>
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; 2026 Reem Haggar</p>
+      <ul class="site-footer__links">
+        <li><a href="https://github.com/reem-haggar" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/reem-haggar-a37184321/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="#top">Back to top ↑</a></li>
+      </ul>
+    </div>
   </footer>
-
 </body>
 </html>
