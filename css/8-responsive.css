@@ -1,0 +1,60 @@
+/* ==========================================================
+   8) RESPONSIVE
+   Desktop-first هنا: بنصغّر التصميم تدريجيًا للشاشات الأصغر.
+   ========================================================== */
+
+/* ----- Tablet ----- */
+@media (max-width: 960px) {
+  .grid--4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .hero__inner,
+  .project,
+  .about {
+    grid-template-columns: 1fr;
+  }
+
+  .about__photo {
+    max-width: 360px;
+  }
+
+  .hero__visual {
+    order: -1;               /* الصورة فوق النص على الموبايل */
+  }
+
+  .chip--1 { left: -4%; }
+  .chip--2 { right: -4%; }
+}
+
+/* ----- Mobile ----- */
+@media (max-width: 760px) {
+  .main-nav__list {
+    display: none;           /* نخفي الروابط ونبقي زر Hire me */
+  }
+}
+
+@media (max-width: 560px) {
+  .grid--4 {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding-block: var(--space-5);
+  }
+
+  .project {
+    padding: var(--space-3);
+  }
+
+  .contact {
+    padding-block: var(--space-5);
+  }
+
+  .site-footer__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
